@@ -1,0 +1,21 @@
+{
+  "name": "icongraphik",
+  "version": "1.0.0",
+  "description": "Finds the screens an app has forgotten (empty lists, failed requests, a missing 404 page) and fills them with a picture, a title, a sentence and a button in the colours of the app. Also searches UI icons and illustrations.",
+  "author": {
+    "name": "IconGraphik",
+    "url": "https://icongraphik.com"
+  },
+  "homepage": "https://icongraphik.com/plugins",
+  "privacyPolicyUrl": "https://icongraphik.com/privacy",
+  "license": "MIT",
+  "keywords": [
+    "empty states",
+    "error pages",
+    "illustrations",
+    "icons",
+    "svg",
+    "react",
+    "shadcn"
+  ]
+}
