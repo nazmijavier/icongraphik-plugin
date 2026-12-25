@@ -23,6 +23,7 @@ It reads files, needs no packages and sends nothing. It prints every gap with fi
 The scanner reads text. It does not run the app. So:
 
 - Open every place it names. Drop a gap when a parent, a layout or a hook already handles it.
+- The places under “Worth a look” are questions. Answer them from the code and keep only what is really missing.
 - Then look yourself for what text search cannot see:
   - The first day: what does somebody see who has just signed up and has nothing yet?
   - The end: what comes after the last task, the last step, the finished import?
@@ -73,7 +74,7 @@ Save the file with `curl -o`, do not read a long drawing into the conversation. 
 
 Free, no account: `no-activity`, `no-notifications`, `wrong-password`, `payment-failed`, `no-results`, `no-files`, `something-went-wrong`, `offline`, `under-maintenance`, `page-not-found`, `link-expired`, `no-data`, `item-gone`, `session-expired`, `upload-failed`, `no-access`, `no-comments`, `too-many-tries`, `no-connections`, `sold-out`.
 
-Everything else is part of IconGraphik Ultimate (1,020 pictures for AI products, CRM and sales, projects and tasks, online shop, HR and hiring, analytics, customer support, security, health, fitness, money, accounting, education, developer tools, music and video, smart home, local bookings, delivery and more). See a picture before you suggest it: `https://icongraphik.com/states/<name>`. A member adds the header `Authorization: Bearer <key>`; read the key from the environment variable `ICONGRAPHIK_KEY` and never write it into a file. When there is no key, use the free picture that comes closest and tell the user which one would fit better.
+Everything else is part of IconGraphik Ultimate (2,680 pictures for AI products, CRM and sales, projects and tasks, online shop, HR and hiring, analytics, customer support, security, health, fitness, money, accounting, education, developer tools, music and video, smart home, local bookings, delivery, real estate, restaurants, events, habits and journals, travel, plans and billing, teams and workspaces, integrations and automation, first steps, tables, imports and exports, service status and updates, documents and signing, meetings and scheduling, dashboard widgets, settings menu, features of a plan, AI agents, AI images and video, AI for meetings and voice, AI that answers from your documents, AI writing, building with AI models, safe and honest AI, AI that writes code, medication and pharmacy, video visits, mental health and therapy, front desk of a clinic, hospital wards and nursing, pregnancy and baby, food and nutrition, sleep and rest, living with a condition, health insurance and claims, health records and consent, care at home and family carers, laboratory tests, symptoms, kinds of doctors, body measurements, marketing and newsletters and more). See a picture before you suggest it: `https://icongraphik.com/states/<name>`. A member adds the header `Authorization: Bearer <key>`; read the key from the environment variable `ICONGRAPHIK_KEY` and never write it into a file. When there is no key, use the free picture that comes closest and tell the user which one would fit better.
 
 ## 5. Put it in
 

@@ -9,7 +9,7 @@
     {
       "name": "icongraphik",
       "source": "./",
-      "description": "Finds the screens an app has forgotten (empty lists, failed requests, a missing 404 page) and fills them with a picture, a title, a sentence and a button in the colours of the app. Also searches UI icons and illustrations."
+      "description": "Finds the screens an app has forgotten (empty lists, failed requests, a missing 404 page) and fills them with a picture, a title, a sentence and a button in the colours of the app. Also searches UI icons, illustrations and 3D pictures."
     }
   ]
 }
